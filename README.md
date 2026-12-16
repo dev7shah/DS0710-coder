@@ -35,7 +35,7 @@
  ║  DEV SHAH | Data Analytics & Developer Tooling Programmer                   ║
  ║                                                                             ║
  ║  Focus      : Data Analytics • Repository Intelligence • Systems Design     ║
- ║  Core Stack : Python • SQL • Pandas • NumPy • Matplotlib                    ║
+ ║  Core Stack : Python • SQL• Pandas • NumPy • Matplotlib                   ║
  ║  Flagship   : ContextL (contextl.web.app | Repository Intelligence)         ║
  ╚═════════════════════════════════════════════════════════════════════════════╝
 ```
